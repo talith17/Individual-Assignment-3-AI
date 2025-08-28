@@ -1,0 +1,32 @@
+---
+title: "Skills"
+---
+**Soft Skills**
+
+• Effective communication.
+
+• Attention to detail.
+
+• Adaptability.
+
+• Work under pressure.
+
+• Dedicated.
+
+• Recursive.
+
+• Leadership and teamwork.
+
+• Rapid learning.
+
+**Technical Knowledge**
+
+• Microsoft Excel.
+
+• R studio.
+
+• Tableau.
+
+• Python.
+
+• Project libre.

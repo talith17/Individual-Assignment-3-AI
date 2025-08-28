@@ -1,0 +1,54 @@
+---
+title: "Resume"
+format:
+  html:
+    html-preserve: true
+---
+
+**Objective**
+
+Engage in projects and collaborate within teams to enhance my professional experience and foster growth. Apply and expand my knowledge and skills while contributing meaningfully and exploiting marvelous opportunities in my academic and professional journey.
+
+**Profesional Profile**
+
+**I BC Children's Hospital**
+
+Currently working as a research volunteer, supporting technicians and PhD students in gastrointestinal research. Conduct PCR for mycoplasma testing and qPCR for gene expression studies. Assist with organoid isolation and preservation, reagent preparation, in vivo tissue processing, and data visualization using RStudio for student-led research projects.
+
+**II Bialtec S.A.S**
+
+Completed a one-semester role as a microbiology analyst, supporting research on the evaluation of probiotics as an alternative to growth antibiotics in animals. Performed quality tests on biological inputs and encapsulated probiotics using standardized digestion methods and PCR. Developed aseptic protocols to prevent contamination, prepared reports, and volunteered in fermentation to expand knowledge on the functioning and test assembly on bioreactors.
+
+**III Academic Experience at University of Los Andes, Colombia**
+
+Microbiologist, with an undergraduate program thesis focused on the isolation and characterization of bacteriophages capable of infecting Staphylococcus aureus methicillin resistant. Supported PhD students in phage isolation for Salmonella, E. coli, Klebsiella pneumoniae and Cutibacterium acnes. Performed one-step growth curves, host range testing, and spot tests to assess phage efficacy and specificity.
+
+**IV experience as Professor Assistant at University of Los Andes**
+
+Professor assistant in the Molecular Biology laboratory, during the academic period 2021-2.
+Professor assistant of the subject “Fundamentals of Cellular and Molecular Biology” during the period 2022-2.
+Professor assistant in the laboratory field of the Master’s in Science course “Biology of Bacteriophages” during the period of 2022-2.
+
+**Education**
+
+**BSc. Microbiology**
+August 2019-July 2023.
+Universidad de Los Andes.
+Final GPA 4.21/5.
+
+**Master’s in Business Administration**
+January 2024 - Uptoday.
+University Canada West.
+
+**Language Proficiency**
+English - Advanced (TOEFL IBT Score: 100, 2024). Spanish - Native Language
+
+
+<div class="card" style="width: 20rem; margin:auto; text-align:center; padding:20px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); border-radius: 12px;">
+
+  <p class="card-text">Download a copy of my resume as PDF.</p>
+  <a href="CV_1.pdf" download class="btn btn-primary" style="padding:15px; width:200px;">
+    ⬇️ Download
+  </a>
+
+</div>

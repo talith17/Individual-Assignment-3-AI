@@ -1,0 +1,28 @@
+project:
+  type: website
+  output-dir: docs   # <- must be under project:
+
+website:
+  title: "Individual Assignment 3- AI"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: Resume.qmd
+        text: Resume
+      - href: Projects.qmd
+        text: Projects
+      - href: Certifications.qmd
+        text: Certifications
+      - href: Skills.qmd
+        text: Skills
+      - href: Contact.qmd
+        text: Contact Information
+
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+    css: styles.css
+    toc: true

@@ -1,0 +1,10 @@
+---
+title: "Welcome to my website!"
+---
+![](photo.png){fig-align="center" width=300px}
+
+
+
+My name is Talith Roiter and I am a Microbiologist. I completed my bachelor's degree in Colombia at the University of Los Andes in 2023. After the completion of my undergrad I migrated to Canada to pursue an MBA at University Canada West. I believe that acquiring administration knowledge is highly valuable in the personal and professional life. Specifically, in the health and pharmaceutical industry, the management of projects, inventory and raise of capital are constant factors to consider. 
+
+Currently, I am in the final term of my Master's degree. In paraller, I work as a research volunteer at the BC Children's Hospital, supporting technicians and PhD students in gastrointestinal research. My responsibilities include conducting PCR for mycoplasma testing and qPCR for gene expression studies; Assist with organoid isolation and preservation; reagent preparation; in vivo tissue processing; and data visualization using RStudio for student research projects.  
